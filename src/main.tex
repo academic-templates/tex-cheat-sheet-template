@@ -237,7 +237,7 @@
 \item Rule 7: mixed multiplicities $\rightarrow$ copy key from single-valued side to multivalued side.
 \item Rule 8a: inheritance with shared superclass key, proper multiplicities, XOR constraints.
 \item Rule 8b: flatten hierarchy by copying superclass attributes into subclasses and removing superclass.
-\item Rule 8b note: it is a \textbf{good idea to document this modification}.
+\item Rule 8b note: \textbf{document which superclass attributes were copied and where}.
 \end{itemize}
 \end{multicols}
 }
@@ -253,9 +253,9 @@
 
 \paragraphbox{Volumetrics Example}
 \begin{itemize}\compresslist
-\item Record size: 49 bytes; overhead: 30\%; total record size: 63.7.
+\item Record size: 49 bytes; overhead: 30\%; total record size: 63.7 bytes.
 \item Initial rows: 50,000 $\rightarrow$ initial volume: 3,185,000.
-\item Growth: 1,000 rows/month $\rightarrow$ 3-year volume: 5,478,200.
+\item Growth: 1,000 rows/month $\rightarrow$ 3-year volume: 5,478,200 bytes.
 \end{itemize}
 }
 
