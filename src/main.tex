@@ -3,22 +3,22 @@
 \usepackage{styles/cheatsheet}
 
 %-------------------------------- HEADER INFORMATION ------------------------------------
-\title{Title}
-\author{John Doe}
+\title{System Analysis \& Design Cheat Sheet}
+\author{Chapter 7 + Chapter 9 Notes}
 \date{\today}
-\def\institute{J. Doe Inc}
+\def\institute{Design \& Data Management Review}
 %-------------------------------- CUSTOM PARAMETERS -------------------------------------
-\def\logoA{logo1}						% upper left corner
-\def\logoB{logo2}						% upper right corner
-\def\bgcolorA{white}					% background color for the gradient on the left side of the poster
-\def\bgcolorB{white}					% background color for the gradient on the right side of the poster
-\def\bdcolor{FirstBlue}					% border color of the content boxes
-\def\hdcolorA{SecondBlue}				% background color for the gradient on the left side of the header in the content boxes
-\def\hdcolorB{FirstBlue}				% background color for the gradient on the right side of the header in the content boxes
-\def\hdfontcolor{white}					% text color for the header text in the content boxes
-\def\boxbgcolor{\hdcolorA!5}			% background color of the content boxes
-\def\parbgcolor{\hdcolorA!20}			% background color of the paragraph headings in the content boxes
-\def\partextcolor{black}				% text color for the paragraph headings in the content boxes
+\def\logoA{logo1}% upper left corner
+\def\logoB{logo2}% upper right corner
+\def\bgcolorA{white}% background color for the gradient on the left side of the poster
+\def\bgcolorB{white}% background color for the gradient on the right side of the poster
+\def\bdcolor{FirstBlue}% border color of the content boxes
+\def\hdcolorA{SecondBlue}% background color for the gradient on the left side of the header in the content boxes
+\def\hdcolorB{FirstBlue}% background color for the gradient on the right side of the header in the content boxes
+\def\hdfontcolor{white}% text color for the header text in the content boxes
+\def\boxbgcolor{\hdcolorA!5}% background color of the content boxes
+\def\parbgcolor{\hdcolorA!20}% background color of the paragraph headings in the content boxes
+\def\partextcolor{black}% text color for the paragraph headings in the content boxes
 %% this gets loaded based on the parameters defined here before
 \usepackage{styles/customposter}
 %----------------------------------------------------------------------------------------
@@ -26,197 +26,158 @@
 \begin{document}
 \begin{cheatsheet}
 
-\headerbox{Objectives}{name=objectives,column=0,row=0}{
+\headerbox{Ch7 Introduction \& Process}{name=objectives,column=0,row=0}{
+\paragraphbox{Moving on to Design}
+\begin{itemize}\compresslist
+\item Analysis determines business needs; design defines \textbf{how to build}.
+\item Design is a blueprint to implement the system and decide physical architecture.
+\item Analysis and design are highly interrelated; prototyping can force going back and forth.
+\end{itemize}
 
-\paragraphbox{Donec non nisl a arcu consequat varius}
-
-Sed suscipit cursus luctus. Nulla sit amet elit augue. Curabitur scelerisque mollis dolor, quis blandit lorem condimentum at. Pellentesque sed nibh vel \textbf{dolor} sagittis semper. 
-
+\paragraphbox{Design Process}
 \begin{enumerate}\compresslist
-\item Feugiat vitae elit
-\item Bibendum ante sed lacinia eros
-\item Curabitur scelerisque arcu consequat varius
-\item Dapibus nulla id purus consectetur
-\item Fringilla integer 
+\item Verify and validate analysis models.
+\item Evolve analysis models into design models.
+\item Create packages and package diagrams.
+\item Decide on design/acquisition strategy.
 \end{enumerate}
-
-\vspace{0.3em} % When there are two boxes, some whitespace may need to be added if the one on the right has more content
 }
 
-%----------------------------------------------------------------------------------------
-%	INTRODUCTION
-%----------------------------------------------------------------------------------------
-
-\headerbox{Introduction}{name=introduction,column=1,row=0,bottomaligned=objectives}{
-
-Aliquam non lacus dolor, \textit{a aliquam quam}. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nulla in nibh mauris. Donec vel ligula nisi, a lacinia arcu. Sed mi dui, malesuada vel consectetur et, egestas porta nisi. Sed eleifend pharetra dolor, et dapibus est vulputate eu. \textbf{Integer faucibus elementum felis vitae fringilla.} In hac habitasse platea dictumst. Duis tristique rutrum nisl, nec vulputate elit porta ut. Donec sodales sollicitudin turpis sed convallis. Etiam mauris ligula, blandit adipiscing condimentum eu, dapibus pellentesque risus.
+\headerbox{Verify \& Validate Analysis Models}{name=introduction,column=1,row=0,bottomaligned=objectives}{
+\begin{itemize}\compresslist
+\item Confirm models represent the problem domain accurately.
+\item Balance models by cross-checking documents/diagrams for consistency.
+\item \textbf{Functional vs Structural:} classes vs use cases; use-case events vs class operations.
+\item \textbf{Functional vs Behavioral:} sequence diagrams vs use cases; actors/messages in sequences or CRUDE vs use-case actors/events.
+\item \textbf{Structural vs Behavioral:} CRUDE objects vs classes; sequence objects vs class diagram objects; messages vs operations.
+\end{itemize}
 }
 
-%----------------------------------------------------------------------------------------
-%	RESULTS 1
-%----------------------------------------------------------------------------------------
-
-\headerbox{Results 1}{name=results,column=2,span=2,row=0}{
-
+\headerbox{Evolving Analysis to Design}{name=results,column=2,span=2,row=0}{
 \begin{multicols}{2}
-\vspace{1em}
-\begin{center}
-\includegraphics[width=0.8\linewidth]{placeholder}
-\captionof{figure}{Figure caption}
-\end{center}
+\paragraphbox{Purpose and Direction}
+\begin{itemize}\compresslist
+\item Analysis models describe \emph{problem domain}; design models describe \emph{solution domain}.
+\item Include functional and non-functional requirements.
+\item Evolve toward optimal domain-oriented design models: factoring, partitions/collaborations, layers.
+\end{itemize}
 
-Aliquam auctor, metus id ultrices porta, risus enim cursus sapien, quis iaculis sapien tortor sed odio. Mauris ante orci, euismod vitae tincidunt eu, porta ut neque. Aenean sapien est, viverra vel lacinia nec, venenatis eu nulla. Maecenas ut nunc nibh, et tempus libero. Aenean vitae risus ante. Pellentesque condimentum dui. Etiam sagittis purus non tellus tempor volutpat. Donec et dui non massa tristique adipiscing.
-\end{multicols}
+\paragraphbox{Factoring}
+\begin{itemize}\compresslist
+\item Create modules for similarities/differences between units of interest.
+\item Can create \textbf{new classes or new methods}.
+\item New classes can be formed via generalization and aggregation.
+\item Use abstraction and refinement.
+\end{itemize}
 
-%------------------------------------------------
+\paragraphbox{Partitions and Collaborations}
+\begin{itemize}\compresslist
+\item Partition = subsystem of closely collaborating classes.
+\item Based on activity patterns from class diagrams and CRUDE matrix.
+\item Collaboration styles: client, server, contract.
+\item Purpose: determine which classes should be grouped together.
+\end{itemize}
 
-\begin{multicols}{2}
-\vspace{1em}
-Sed fringilla tempus hendrerit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Etiam ut elit sit amet metus lobortis consequat sit amet in libero. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vel sem magna. Nunc at convallis urna. Risus ante. Pellentesque condimentum dui. Etiam sagittis purus non tellus tempor volutpat. Donec et dui non massa tristique adipiscing. Quisque vestibulum eros eu.
+\columnbreak
+\paragraphbox{Layered View}
+\begin{itemize}\compresslist
+\item Use packages/package diagrams to represent architecture layers.
+\item Proposed layers: Foundation, Problem Domain, Data Management, HCI, Physical Architecture.
+\end{itemize}
 
-\begin{center}
-\includegraphics[width=0.8\linewidth]{placeholder}
-\captionof{figure}{Figure caption}
-\end{center}
-
-\end{multicols}
-}
-
-%----------------------------------------------------------------------------------------
-%	REFERENCES
-%----------------------------------------------------------------------------------------
-
-\headerbox{References}{name=references,column=0,above=bottom}{\printreferences}
-
-%----------------------------------------------------------------------------------------
-%	FUTURE RESEARCH
-%----------------------------------------------------------------------------------------
-
-\headerbox{Future Research}{name=futureresearch,column=1,span=2,aligned=references,above=bottom}{ % This block is as tall as the references block
-
-\begin{multicols}{2}
-Integer sed lectus vel mauris euismod suscipit. Praesent a est a est ultricies pellentesque. Donec tincidunt, nunc in feugiat varius, lectus lectus auctor lorem, egestas molestie risus erat ut nibh.
-
-Maecenas viverra ligula a risus blandit vel tincidunt est adipiscing. Suspendisse mollis iaculis sem, in \emph{imperdiet} orci porta vitae. Quisque id dui sed ante sollicitudin sagittis.
+\paragraphbox{Layer Essentials}
+\begin{itemize}\compresslist
+\item \textbf{Foundation:} fundamental data types, data structures, utility abstractions.
+\item \textbf{Problem Domain:} factoring, cohesion, coupling, encapsulation, inheritance.
+\item \textbf{Data Management:} object persistence, data access/manipulation classes.
+\item \textbf{HCI:} separates UI classes from problem-domain classes.
+\item \textbf{Physical Architecture:} execution on computers/networks (e.g., sockets/ports/printers).
+\end{itemize}
 \end{multicols}
 }
 
-%----------------------------------------------------------------------------------------
-%	CONTACT INFORMATION
-%----------------------------------------------------------------------------------------
+\headerbox{Packages \& Package Diagrams}{name=method,column=0,below=objectives,bottomaligned=conclusion}{
+\begin{itemize}\compresslist
+\item Package = logical grouping of UML elements to simplify diagrams.
+\item Package diagrams show relationships (aggregation, association, dependency).
+\item Dependency arrow: from dependent package to required package; changes can propagate.
+\item Dependency is a semantic relationship.
+\item Naming: keep package names simple but descriptive.
+\item Ensure packages are cohesive.
+\item Organize by inheritance, aggregation/composition, or collaboration.
+\item Position diagrams for readability (inheritance vs aggregation/association layouts).
+\end{itemize}
+}
 
-\headerbox{Contact Information}{name=contact,column=3,aligned=references,above=bottom}{ % This block is as tall as the references block
+\headerbox{Design Strategies \& Acquisition}{name=results2,column=1,below=objectives,bottomaligned=conclusion}{
+\begin{itemize}\compresslist
+\item Strategies: custom in-house, packaged software (e.g., SAP/PeopleSoft), outsourcing.
+\item \textbf{Custom:} specialized requirements, flexible/creative solutions, easier/faster support for business problems; builds internal skills; may \textbf{excessively burden IT staff} (multiple projects/skills).
+\item \textbf{Packaged:} already written, short install time, vendor expertise, \textbf{more thoroughly tested and proven}; from components/tools to enterprise systems; must fit provided functionality; customization, parameter tuning, workarounds, vendor support.
+\item \textbf{Outsourcing:} transfer decision/control to supplier; consulting/programming/IT functions can be outsourced; risks include loss of control/confidentiality/expertise; choose vendor carefully; assign full-time outsourcer manager.
+\item Contract types: time-and-arrangement, fixed-price, \textbf{value-added}.
+\item System integration: combine packages, legacy systems, and new software; key challenge is data integration.
+\item Acquisition steps: identify in-house tools/skills, evaluate packages, locate vendors, use RFP/RFI/RFQ, compare alternatives using technical/economic/organizational criteria.
+\end{itemize}
+}
 
+\headerbox{Ch7 Quiz Traps \& Quick Recall}{name=conclusion,column=2,span=2,row=0,below=results,above=references}{
+\begin{multicols}{2}
+\paragraphbox{Key Traps (Restored)}
+\begin{itemize}\compresslist
+\item Q3: \textbf{Data structure} is \textbf{not} a software architecture layer.
+\item Q5: \textbf{Rely on end-users} is \textbf{not} a fundamental IS development approach.
+\item Q7 trap: custom development does \textbf{not} remove all project risk.
+\item Q8: every sequence diagram must tie to a use case.
+\item Q10: outsourcing is \textbf{not} best for every project.
+\end{itemize}
+
+\paragraphbox{Quiz Snapshot (Ch7)}
+\begin{itemize}\compresslist
+\item Score: 9/10 (90\%).
+\item Foundation layer contains fundamental data type classes.
+\item URLConnection is not a Data Management layer class.
+\item Data management layer handles persistence.
+\item RFP/RFI/RFQ support acquisition decisions.
+\end{itemize}
+
+\columnbreak
+\paragraphbox{Concepts Often Missed}
+\begin{itemize}\compresslist
+\item Design and analysis iterate back-and-forth.
+\item Design includes physical architecture decisions.
+\item Partitioning and collaboration directly guide class grouping.
+\item Package dependency changes may force dependent package updates.
+\end{itemize}
+\end{multicols}
+}
+
+\headerbox{Cross-Chapter Pointers}{name=references,column=0,above=bottom}{
+\begin{itemize}\compresslist
+\item Ch7 and Ch9 link through Data Management Layer design decisions.
+\item DAM classes bridge problem-domain objects and persistence format.
+\item Optimization and nonfunctional requirements heavily influence design choices.
+\end{itemize}
+}
+
+\headerbox{Visuals to Remember (Textual Cues)}{name=futureresearch,column=1,span=2,aligned=references,above=bottom}{
+\begin{multicols}{2}
+\begin{itemize}\compresslist
+\item Sample package-layer hierarchy: HCI $\rightarrow$ PD $\rightarrow$ DM/Physical $\rightarrow$ Foundation.
+\item ERD examples: Patient/Symptom/Appointment mapping patterns.
+\item DAM class diagrams: Patient-DAM, Symptom-DAM, Appointment-DAM.
+\item Index example: Payment Type Index to Order pointer flow.
+\item Organization charts: in-house vs outsourcing structures.
+\end{itemize}
+\end{multicols}
+}
+
+\headerbox{Chapter Coverage}{name=contact,column=3,aligned=references,above=bottom}{
 \begin{description}\compresslist
-\item[Web] www.university.edu/smithlab
-\item[Email] john@smith.com
-\item[Phone] +1 (000) 111 1111
+\item[Chapter 7] Moving on to Design
+\item[Chapter 9] Data Management Layer Design
+\item[Quizzes] Ch7 + Ch9 traps and key corrections
 \end{description}
-}
-
-%----------------------------------------------------------------------------------------
-%	CONCLUSION
-%----------------------------------------------------------------------------------------
-
-\headerbox{Conclusion}{name=conclusion,column=2,span=2,row=0,below=results,above=references}{
-
-\begin{multicols}{2}
-
-\tikzstyle{decision} = [diamond, draw, fill=blue!20, text width=4.5em, text badly centered, node distance=2cm, inner sep=0pt]
-\tikzstyle{block} = [rectangle, draw, fill=blue!20, text width=5em, text centered, rounded corners, minimum height=4em]
-\tikzstyle{line} = [draw, -latex']
-\tikzstyle{cloud} = [draw, ellipse, fill=red!20, node distance=3cm, minimum height=2em]
-
-\begin{tikzpicture}[node distance = 2cm, auto]
-\node [block] (init) {Initialize Model};
-\node [cloud, left of=init] (Start) {Start};
-\node [cloud, right of=init] (Start2) {Start Two};
-\node [block, below of=init] (init2) {Initialize Two};
-\node [decision, below of=init2] (End) {End};
-\path [line] (init) -- (init2);
-\path [line] (init2) -- (End);
-\path [line, dashed] (Start) -- (init);
-\path [line, dashed] (Start2) -- (init);
-\path [line, dashed] (Start2) |- (init2);
-\end{tikzpicture}
-
-%------------------------------------------------
-
-\begin{itemize}\compresslist
-\item Pellentesque eget orci eros. Fusce ultricies, tellus et pellentesque fringilla, ante massa luctus libero, quis tristique purus urna nec nibh. Phasellus fermentum rutrum elementum. Nam quis justo lectus.
-\item Vestibulum sem ante, hendrerit a gravida ac, blandit quis magna.
-\item Donec sem metus, facilisis at condimentum eget, vehicula ut massa. Morbi consequat, diam sed convallis tincidunt, arcu nunc.
-\item Nunc at convallis urna. Risus ante. Pellentesque condimentum dui. Etiam sagittis purus non tellus tempor volutpat. Donec et dui non massa tristique adipiscing.
-\end{itemize}
-
-\end{multicols}
-}
-
-%----------------------------------------------------------------------------------------
-%	MATERIALS AND METHODS
-%----------------------------------------------------------------------------------------
-
-\headerbox{Materials \& Methods}{name=method,column=0,below=objectives,bottomaligned=conclusion}{ % This block's bottom aligns with the bottom of the conclusion block
-
-The following materials were required to complete the research:
-
-\begin{itemize}\compresslist
-\item Curabitur pellentesque dignissim
-\item Eu facilisis est tempus quis
-\item Duis porta consequat lorem
-\item Eu facilisis est tempus quis
-\end{itemize}
-
-The following equations were used for statistical analysis:
-
-\begin{equation}
-\cos^3 \theta =\frac{1}{4}\cos\theta+\frac{3}{4}\cos 3\theta
-\label{eq:refname}
-\end{equation}
-
-\begin{equation}
-E = mc^{2}
-\label{eqn:Einstein}
-\end{equation}
-
-Phasellus imperdiet, tortor vitae congue bibendum, felis enim sagittis lorem, et volutpat ante orci sagittis mi. Morbi rutrum laoreet semper. Morbi accumsan enim nec tortor consectetur non commodo nisi sollicitudin. Proin sollicitudin. Pellentesque eget orci eros. Fusce ultricies, tellus et pellentesque fringilla, ante massa luctus libero, quis tristique purus urna nec nibh.
-}
-
-%----------------------------------------------------------------------------------------
-%	RESULTS 2
-%----------------------------------------------------------------------------------------
-
-\headerbox{Results 2}{name=results2,column=1,below=objectives,bottomaligned=conclusion}{ % This block's bottom aligns with the bottom of the conclusion block
-
-Donec faucibus purus at tortor egestas eu fermentum dolor facilisis. Maecenas tempor dui eu neque fringilla rutrum. Mauris \emph{lobortis} nisl accumsan.
-
-\begin{center}
-\begin{tabular}{l l l}
-\toprule
-\textbf{Treatments} & \textbf{Response 1} & \textbf{Response 2}\\
-\midrule
-Treatment 1 & 0.0003262 & 0.562 \\
-Treatment 2 & 0.0015681 & 0.910 \\
-Treatment 3 & 0.0009271 & 0.296 \\
-\bottomrule
-\end{tabular}
-\captionof{table}{Table caption}
-\end{center}
-
-Nulla ut porttitor enim. Suspendisse venenatis dui eget eros gravida tempor. Mauris feugiat elit et augue placerat ultrices. Morbi accumsan enim nec tortor consectetur non commodo.
-
-\begin{center}
-\begin{tabular}{l l l}
-\toprule
-\textbf{Treatments} & \textbf{Response 1} & \textbf{Response 2}\\
-\midrule
-Treatment 1 & 0.0003262 & 0.562 \\
-Treatment 2 & 0.0015681 & 0.910 \\
-Treatment 3 & 0.0009271 & 0.296 \\
-\bottomrule
-\end{tabular}
-\captionof{table}{Table caption}
-\end{center}
 }
 
 \end{cheatsheet}
@@ -225,197 +186,144 @@ Treatment 3 & 0.0009271 & 0.296 \\
 
 \begin{cheatsheet}
 
-\headerbox{Objectives}{name=objectivesp2,column=0,row=0}{
-
-\paragraphbox{Donec non nisl a arcu consequat varius}
-
-Sed suscipit cursus luctus. Nulla sit amet elit augue. Curabitur scelerisque mollis dolor, quis blandit lorem condimentum at. Pellentesque sed nibh vel \textbf{dolor} sagittis semper. 
-
+\headerbox{Ch9 Data Management Layer Design}{name=objectivesp2,column=0,row=0}{
+\paragraphbox{Introduction}
+\begin{itemize}\compresslist
+\item Data management layer includes \textbf{data access/manipulation logic} and \textbf{storage design}.
+\item Four-step approach:
 \begin{enumerate}\compresslist
-\item Feugiat vitae elit
-\item bibendum ante sed lacinia eros in
-\item Curabitur scelerisque arcu consequat varius
-\item Dapibus nulla id purus consectetur
-\item Fringilla integer 
+\item Select storage format.
+\item Map problem-domain objects to persistence format.
+\item Optimize persistence format.
+\item Design Data Access \& Manipulation (DAM) classes.
 \end{enumerate}
-
-\vspace{0.3em} % When there are two boxes, some whitespace may need to be added if the one on the right has more content
+\end{itemize}
 }
 
-%----------------------------------------------------------------------------------------
-%	INTRODUCTION
-%----------------------------------------------------------------------------------------
-
-\headerbox{Introduction}{name=introductionp2,column=1,row=0,bottomaligned=objectivesp2}{
-
-Aliquam non lacus dolor, \textit{a aliquam quam}. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nulla in nibh mauris. Donec vel ligula nisi, a lacinia arcu. Sed mi dui, malesuada vel consectetur et, egestas porta nisi. Sed eleifend pharetra dolor, et dapibus est vulputate eu. \textbf{Integer faucibus elementum felis vitae fringilla.} In hac habitasse platea dictumst. Duis tristique rutrum nisl, nec vulputate elit porta ut. Donec sodales sollicitudin turpis sed convallis. Etiam mauris ligula, blandit adipiscing condimentum eu, dapibus pellentesque risus.
+\headerbox{Selecting Storage Format}{name=introductionp2,column=1,row=0,bottomaligned=objectivesp2}{
+\begin{itemize}\compresslist
+\item Files: sequential/random access.
+\item Database options: End-user DBMS, Enterprise DBMS, OODB, ORDBMS, RDBMS, NoSQL.
+\item End-user DBMS is not for large multi-user enterprise workloads (quiz trap).
+\item Enterprise DBMS supports large volumes and enterprise-wide applications.
+\item SQL is used with relational databases.
+\end{itemize}
 }
 
-%----------------------------------------------------------------------------------------
-%	RESULTS 1
-%----------------------------------------------------------------------------------------
-
-\headerbox{Results 1}{name=resultsp2,column=2,span=2,row=0}{
-
+\headerbox{Database Types \& Mapping Rules}{name=resultsp2,column=2,span=2,row=0}{
 \begin{multicols}{2}
-\vspace{1em}
-\begin{center}
-\includegraphics[width=0.8\linewidth]{placeholder}
-\captionof{figure}{Figure caption}
-\end{center}
+\paragraphbox{RDBMS / ORDBMS / OODB}
+\begin{itemize}\compresslist
+\item RDBMS: tables, primary/foreign keys, referential integrity, SQL.
+\item ORDBMS extends RDBMS with user-defined/complex types; inheritance support varies.
+\item OODB uses extents and Object IDs.
+\item OODB framing: \textbf{Object ID vs primary key, referential integrity, no foreign key}.
+\item OODB remains a smaller market share.
+\end{itemize}
 
-Aliquam auctor, metus id ultrices porta, risus enim cursus sapien, quis iaculis sapien tortor sed odio. Mauris ante orci, euismod vitae tincidunt eu, porta ut neque. Aenean sapien est, viverra vel lacinia nec, venenatis eu nulla. Maecenas ut nunc nibh, et tempus libero. Aenean vitae risus ante. Pellentesque condimentum dui. Etiam sagittis purus non tellus tempor volutpat. Donec et dui non massa tristique adipiscing.
-\end{multicols}
+\paragraphbox{RDBMS Mapping Rules (1--4)}
+\begin{itemize}\compresslist
+\item Rule 1: map concrete problem-domain classes to tables; map abstract classes with multiple direct subclasses.
+\item Rule 2: map single-valued attributes to columns.
+\item Rule 3: map methods to stored procedures/program modules.
+\item Rule 4: map single-valued aggregation/association using foreign keys.
+\end{itemize}
 
-%------------------------------------------------
-
-\begin{multicols}{2}
-\vspace{1em}
-Sed fringilla tempus hendrerit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Etiam ut elit sit amet metus lobortis consequat sit amet in libero. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vel sem magna. Nunc at convallis urna. isus ante. Pellentesque condimentum dui. Etiam sagittis purus non tellus tempor volutpat. Donec et dui non massa tristique adipiscing. Quisque vestibulum eros eu.
-
-\begin{center}
-\includegraphics[width=0.8\linewidth]{placeholder}
-\captionof{figure}{Figure caption}
-\end{center}
-
-\end{multicols}
-}
-
-%----------------------------------------------------------------------------------------
-%	REFERENCES
-%----------------------------------------------------------------------------------------
-
-\headerbox{References}{name=referencesp2,column=0,above=bottom}{\printreferences}
-
-%----------------------------------------------------------------------------------------
-%	FUTURE RESEARCH
-%----------------------------------------------------------------------------------------
-
-\headerbox{Future Research}{name=futureresearchp2,column=1,span=2,aligned=referencesp2,above=bottom}{ % This block is as tall as the references block
-
-\begin{multicols}{2}
-Integer sed lectus vel mauris euismod suscipit. Praesent a est a est ultricies pellentesque. Donec tincidunt, nunc in feugiat varius, lectus lectus auctor lorem, egestas molestie risus erat ut nibh.
-
-Maecenas viverra ligula a risus blandit vel tincidunt est adipiscing. Suspendisse mollis iaculis sem, in \emph{imperdiet} orci porta vitae. Quisque id dui sed ante sollicitudin sagittis.
+\columnbreak
+\paragraphbox{RDBMS Mapping Rules (5--8)}
+\begin{itemize}\compresslist
+\item Rule 5: multivalued attributes/repeating groups $\rightarrow$ new table (1-to-many).
+\item Rule 6: multivalued associations $\rightarrow$ associative table with both keys (many-to-many).
+\item Rule 7: mixed multiplicities $\rightarrow$ copy key from single-valued side to multivalued side.
+\item Rule 8a: inheritance with shared superclass key, proper multiplicities, XOR constraints.
+\item Rule 8b: flatten hierarchy by copying superclass attributes into subclasses and removing superclass.
+\item Rule 8b note: it is a \textbf{good idea to document this modification}.
+\end{itemize}
 \end{multicols}
 }
 
-%----------------------------------------------------------------------------------------
-%	CONTACT INFORMATION
-%----------------------------------------------------------------------------------------
+\headerbox{Optimization \& Volumetrics}{name=methodp2,column=0,below=objectivesp2,bottomaligned=conclusionp2}{
+\paragraphbox{Tradeoffs}
+\begin{itemize}\compresslist
+\item Improve storage efficiency: normalization (less redundancy/nulls).
+\item Improve access speed: de-normalization, clustering, indexing.
+\item Clustering places similar records close together and \textbf{reduces disk access time}.
+\item Indexing uses in-memory index entries + pointers; \textbf{memory lookup is faster than disk search}.
+\end{itemize}
 
-\headerbox{Contact Information}{name=contactp2,column=3,aligned=referencesp2,above=bottom}{ % This block is as tall as the references block
+\paragraphbox{Volumetrics Example}
+\begin{itemize}\compresslist
+\item Record size: 49 bytes; overhead: 30\%; total record size: 63.7.
+\item Initial rows: 50,000 $\rightarrow$ initial volume: 3,185,000.
+\item Growth: 1,000 rows/month $\rightarrow$ 3-year volume: 5,478,200.
+\end{itemize}
+}
 
+\headerbox{DAM Design \& NFRs}{name=results2p2,column=1,below=objectivesp2,bottomaligned=conclusionp2}{
+\begin{itemize}\compresslist
+\item Create one DAM class for each concrete problem-domain class (simple rule).
+\item DAM operations may touch multiple tables even with one class-per-domain mapping.
+\item Mapping from problem domain to RDBMS is \textbf{not} always one-to-one (quiz trap).
+\item Nonfunctional requirements affecting DM design:
+\begin{itemize}\compresslist
+\item Operational: hardware, OS.
+\item Performance: speed and capacity.
+\item Security: access control, encryption, backup.
+\item Cultural/political constraints can shape storage decisions.
+\end{itemize}
+\end{itemize}
+}
+
+\headerbox{Ch9 Quiz Results \& Traps}{name=conclusionp2,column=2,span=2,row=0,below=resultsp2,above=referencesp2}{
+\begin{multicols}{2}
+\paragraphbox{Score: 9/9 (100\%)}
+\begin{itemize}\compresslist
+\item End-user DBMS for multiple users in a company $\rightarrow$ False.
+\item Enterprise DBMS supports large-volume enterprise apps.
+\item SQL for relational databases $\rightarrow$ True.
+\item One DAM class per concrete problem-domain class.
+\item One-to-one mapping claim for RDBMS persistence $\rightarrow$ False.
+\end{itemize}
+
+\columnbreak
+\paragraphbox{More Correct Answers}
+\begin{itemize}\compresslist
+\item ORDBMS supports simple + complex types; RDBMS mainly simple types.
+\item Not DM design activity: creating network diagram.
+\item Indexing reason: increase database access speed.
+\item Non-relational product among options: Amazon DynamoDB.
+\item Ch9 Q1 trap framing retained: end-user DBMS fits single user/small workgroup scenarios.
+\end{itemize}
+\end{multicols}
+}
+
+\headerbox{Visual Aids Not Captured in Text}{name=referencesp2,column=0,above=bottom}{
+\begin{itemize}\compresslist
+\item Patient/Symptom/Appointment ERD figure.
+\item Patient-DAM, Symptom-DAM, Appointment-DAM relationship diagrams.
+\item Payment Type Index to Order pointer sample visualization.
+\end{itemize}
+}
+
+\headerbox{Quick Compare \& Reminders}{name=futureresearchp2,column=1,span=2,aligned=referencesp2,above=bottom}{
+\begin{multicols}{2}
+\begin{itemize}\compresslist
+\item RDBMS: mature SQL + tabular schema.
+\item ORDBMS: RDBMS + complex/user-defined types.
+\item OODB: object identity centric (Object ID), no classic foreign keys.
+\item Choose storage format and optimization strategy based on workload and NFRs.
+\item Keep DAM layer separate from problem-domain classes and UI.
+\end{itemize}
+\end{multicols}
+}
+
+\headerbox{Source Set}{name=contactp2,column=3,aligned=referencesp2,above=bottom}{
 \begin{description}\compresslist
-\item[Web] www.university.edu/smithlab
-\item[Email] john@smith.com
-\item[Phone] +1 (000) 111 1111
+\item[ch07.pdf] Chapter 7 lecture points
+\item[ch7-quiz.pdf] Chapter 7 quiz traps/results
+\item[ch09 lecture] Data management layer design
+\item[ch9-quiz.pdf] Chapter 9 quiz results
 \end{description}
-}
-
-%----------------------------------------------------------------------------------------
-%	CONCLUSION
-%----------------------------------------------------------------------------------------
-
-\headerbox{Conclusion}{name=conclusionp2,column=2,span=2,row=0,below=resultsp2,above=referencesp2}{
-
-\begin{multicols}{2}
-
-\tikzstyle{decision} = [diamond, draw, fill=blue!20, text width=4.5em, text badly centered, node distance=2cm, inner sep=0pt]
-\tikzstyle{block} = [rectangle, draw, fill=blue!20, text width=5em, text centered, rounded corners, minimum height=4em]
-\tikzstyle{line} = [draw, -latex']
-\tikzstyle{cloud} = [draw, ellipse, fill=red!20, node distance=3cm, minimum height=2em]
-
-\begin{tikzpicture}[node distance = 2cm, auto]
-\node [block] (init) {Initialize Model};
-\node [cloud, left of=init] (Start) {Start};
-\node [cloud, right of=init] (Start2) {Start Two};
-\node [block, below of=init] (init2) {Initialize Two};
-\node [decision, below of=init2] (End) {End};
-\path [line] (init) -- (init2);
-\path [line] (init2) -- (End);
-\path [line, dashed] (Start) -- (init);
-\path [line, dashed] (Start2) -- (init);
-\path [line, dashed] (Start2) |- (init2);
-\end{tikzpicture}
-
-%------------------------------------------------
-
-\begin{itemize}\compresslist
-\item Pellentesque eget orci eros. Fusce ultricies, tellus et pellentesque fringilla, ante massa luctus libero, quis tristique purus urna nec nibh. Phasellus fermentum rutrum elementum. Nam quis justo lectus.
-\item Vestibulum sem ante, hendrerit a gravida ac, blandit quis magna.
-\item Donec sem metus, facilisis at condimentum eget, vehicula ut massa. Morbi consequat, diam sed convallis tincidunt, arcu nunc.
-\item Nunc at convallis urna. isus ante. Pellentesque condimentum dui. Etiam sagittis purus non tellus tempor volutpat. Donec et dui non massa tristique adipiscing.
-\end{itemize}
-
-\end{multicols}
-}
-
-%----------------------------------------------------------------------------------------
-%	MATERIALS AND METHODS
-%----------------------------------------------------------------------------------------
-
-\headerbox{Materials \& Methods}{name=methodp2,column=0,below=objectivesp2,bottomaligned=conclusionp2}{ % This block's bottom aligns with the bottom of the conclusion block
-
-The following materials were required to complete the research:
-
-\begin{itemize}\compresslist
-\item Curabitur pellentesque dignissim
-\item Eu facilisis est tempus quis
-\item Duis porta consequat lorem
-\item Eu facilisis est tempus quis
-\end{itemize}
-
-The following equations were used for statistical analysis:
-
-\begin{equation}
-\cos^3 \theta =\frac{1}{4}\cos\theta+\frac{3}{4}\cos 3\theta
-\label{eq:refname}
-\end{equation}
-
-\begin{equation}
-E = mc^{2}
-\label{eqn:Einstein}
-\end{equation}
-
-Phasellus imperdiet, tortor vitae congue bibendum, felis enim sagittis lorem, et volutpat ante orci sagittis mi. Morbi rutrum laoreet semper. Morbi accumsan enim nec tortor consectetur non commodo nisi sollicitudin. Proin sollicitudin. Pellentesque eget orci eros. Fusce ultricies, tellus et pellentesque fringilla, ante massa luctus libero, quis tristique purus urna nec nibh.
-}
-
-%----------------------------------------------------------------------------------------
-%	RESULTS 2
-%----------------------------------------------------------------------------------------
-
-\headerbox{Results 2}{name=results2p2,column=1,below=objectivesp2,bottomaligned=conclusionp2}{ % This block's bottom aligns with the bottom of the conclusion block
-
-Donec faucibus purus at tortor egestas eu fermentum dolor facilisis. Maecenas tempor dui eu neque fringilla rutrum. Mauris \emph{lobortis} nisl accumsan.
-
-\begin{center}
-\begin{tabular}{l l l}
-\toprule
-\textbf{Treatments} & \textbf{Response 1} & \textbf{Response 2}\\
-\midrule
-Treatment 1 & 0.0003262 & 0.562 \\
-Treatment 2 & 0.0015681 & 0.910 \\
-Treatment 3 & 0.0009271 & 0.296 \\
-\bottomrule
-\end{tabular}
-\captionof{table}{Table caption}
-\end{center}
-
-Nulla ut porttitor enim. Suspendisse venenatis dui eget eros gravida tempor. Mauris feugiat elit et augue placerat ultrices. Morbi accumsan enim nec tortor consectetur non commodo.
-
-\begin{center}
-\begin{tabular}{l l l}
-\toprule
-\textbf{Treatments} & \textbf{Response 1} & \textbf{Response 2}\\
-\midrule
-Treatment 1 & 0.0003262 & 0.562 \\
-Treatment 2 & 0.0015681 & 0.910 \\
-Treatment 3 & 0.0009271 & 0.296 \\
-\bottomrule
-\end{tabular}
-\captionof{table}{Table caption}
-\end{center}
 }
 
 \end{cheatsheet}
