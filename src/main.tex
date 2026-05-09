@@ -43,16 +43,6 @@
 \end{enumerate}
 }
 
-\headerbox{Verify \& Validate Analysis Models}{name=introduction,column=1,row=0,bottomaligned=objectives}{
-\begin{itemize}\compresslist
-\item Confirm models represent the problem domain accurately.
-\item Balance models by cross-checking documents/diagrams for consistency.
-\item \textbf{Functional vs Structural:} classes vs use cases; use-case events vs class operations.
-\item \textbf{Functional vs Behavioral:} sequence diagrams vs use cases; actors/messages in sequences or CRUDE vs use-case actors/events.
-\item \textbf{Structural vs Behavioral:} CRUDE objects vs classes; sequence objects vs class diagram objects; messages vs operations.
-\end{itemize}
-}
-
 \headerbox{Evolving Analysis to Design}{name=results,column=2,span=2,row=0}{
 \begin{multicols}{2}
 \paragraphbox{Purpose and Direction}
@@ -96,32 +86,15 @@
 \end{multicols}
 }
 
-\headerbox{Packages \& Package Diagrams}{name=method,column=0,below=objectives,bottomaligned=conclusion}{
+\headerbox{Cross-Chapter Pointers}{name=references,column=0,above=bottom}{
 \begin{itemize}\compresslist
-\item Package = logical grouping of UML elements to simplify diagrams.
-\item Package diagrams show relationships (aggregation, association, dependency).
-\item Dependency arrow: from dependent package to required package; changes can propagate.
-\item Dependency is a semantic relationship.
-\item Naming: keep package names simple but descriptive.
-\item Ensure packages are cohesive.
-\item Organize by inheritance, aggregation/composition, or collaboration.
-\item Position diagrams for readability (inheritance vs aggregation/association layouts).
+\item Ch7 and Ch9 link through Data Management Layer design decisions.
+\item DAM classes bridge problem-domain objects and persistence format.
+\item Optimization and nonfunctional requirements heavily influence design choices.
 \end{itemize}
 }
 
-\headerbox{Design Strategies \& Acquisition}{name=results2,column=1,below=objectives,bottomaligned=conclusion}{
-\begin{itemize}\compresslist
-\item Strategies: custom in-house, packaged software (e.g., SAP/PeopleSoft), outsourcing.
-\item \textbf{Custom:} specialized requirements, flexible/creative solutions, easier/faster support for business problems; builds internal skills; may \textbf{excessively burden IT staff} (multiple projects/skills).
-\item \textbf{Packaged:} already written, short install time, vendor expertise, \textbf{more thoroughly tested and proven}; from components/tools to enterprise systems; must fit provided functionality; customization, parameter tuning, workarounds, vendor support.
-\item \textbf{Outsourcing:} transfer decision/control to supplier; consulting/programming/IT functions can be outsourced; risks include loss of control/confidentiality/expertise; choose vendor carefully; assign full-time outsourcer manager.
-\item Contract types: time-and-arrangement, fixed-price, \textbf{value-added}.
-\item System integration: combine packages, legacy systems, and new software; key challenge is data integration.
-\item Acquisition steps: identify in-house tools/skills, evaluate packages, locate vendors, use RFP/RFI/RFQ, compare alternatives using technical/economic/organizational criteria.
-\end{itemize}
-}
-
-\headerbox{Ch7 Quiz Traps \& Quick Recall}{name=conclusion,column=2,span=2,row=0,below=results,above=references}{
+\headerbox{Ch7 Quiz Traps \& Quick Recall}{name=conclusion,column=2,span=2,below=results,above=references}{
 \begin{multicols}{2}
 \paragraphbox{Key Traps (Restored)}
 \begin{itemize}\compresslist
@@ -152,11 +125,38 @@
 \end{multicols}
 }
 
-\headerbox{Cross-Chapter Pointers}{name=references,column=0,above=bottom}{
+\headerbox{Verify \& Validate Analysis Models}{name=introduction,column=1,row=0,bottomaligned=objectives}{
 \begin{itemize}\compresslist
-\item Ch7 and Ch9 link through Data Management Layer design decisions.
-\item DAM classes bridge problem-domain objects and persistence format.
-\item Optimization and nonfunctional requirements heavily influence design choices.
+\item Confirm models represent the problem domain accurately.
+\item Balance models by cross-checking documents/diagrams for consistency.
+\item \textbf{Functional vs Structural:} classes vs use cases; use-case events vs class operations.
+\item \textbf{Functional vs Behavioral:} sequence diagrams vs use cases; actors/messages in sequences or CRUDE vs use-case actors/events.
+\item \textbf{Structural vs Behavioral:} CRUDE objects vs classes; sequence objects vs class diagram objects; messages vs operations.
+\end{itemize}
+}
+
+\headerbox{Packages \& Package Diagrams}{name=method,column=0,below=objectives,bottomaligned=conclusion}{
+\begin{itemize}\compresslist
+\item Package = logical grouping of UML elements to simplify diagrams.
+\item Package diagrams show relationships (aggregation, association, dependency).
+\item Dependency arrow: from dependent package to required package; changes can propagate.
+\item Dependency is a semantic relationship.
+\item Naming: keep package names simple but descriptive.
+\item Ensure packages are cohesive.
+\item Organize by inheritance, aggregation/composition, or collaboration.
+\item Position diagrams for readability (inheritance vs aggregation/association layouts).
+\end{itemize}
+}
+
+\headerbox{Design Strategies \& Acquisition}{name=results2,column=1,below=objectives,bottomaligned=conclusion}{
+\begin{itemize}\compresslist
+\item Strategies: custom in-house, packaged software (e.g., SAP/PeopleSoft), outsourcing.
+\item \textbf{Custom:} specialized requirements, flexible/creative solutions, easier/faster support for business problems; builds internal skills; may \textbf{excessively burden IT staff} (multiple projects/skills).
+\item \textbf{Packaged:} already written, short install time, vendor expertise, \textbf{more thoroughly tested and proven}; from components/tools to enterprise systems; must fit provided functionality; customization, parameter tuning, workarounds, vendor support.
+\item \textbf{Outsourcing:} transfer decision/control to supplier; consulting/programming/IT functions can be outsourced; risks include loss of control/confidentiality/expertise; choose vendor carefully; assign full-time outsourcer manager.
+\item Contract types: time-and-arrangement, fixed-price, \textbf{value-added}.
+\item System integration: combine packages, legacy systems, and new software; key challenge is data integration.
+\item Acquisition steps: identify in-house tools/skills, evaluate packages, locate vendors, use RFP/RFI/RFQ, compare alternatives using technical/economic/organizational criteria.
 \end{itemize}
 }
 
@@ -200,16 +200,6 @@
 \end{itemize}
 }
 
-\headerbox{Selecting Storage Format}{name=introductionp2,column=1,row=0,bottomaligned=objectivesp2}{
-\begin{itemize}\compresslist
-\item Files: sequential/random access.
-\item Database options: End-user DBMS, Enterprise DBMS, OODB, ORDBMS, RDBMS, NoSQL.
-\item End-user DBMS is not for large multi-user enterprise workloads (quiz trap).
-\item Enterprise DBMS supports large volumes and enterprise-wide applications.
-\item SQL is used with relational databases.
-\end{itemize}
-}
-
 \headerbox{Database Types \& Mapping Rules}{name=resultsp2,column=2,span=2,row=0}{
 \begin{multicols}{2}
 \paragraphbox{RDBMS / ORDBMS / OODB}
@@ -242,6 +232,47 @@
 \end{multicols}
 }
 
+\headerbox{Visual Aids Not Captured in Text}{name=referencesp2,column=0,above=bottom}{
+\begin{itemize}\compresslist
+\item Patient/Symptom/Appointment ERD figure.
+\item Patient-DAM, Symptom-DAM, Appointment-DAM relationship diagrams.
+\item Payment Type Index to Order pointer sample visualization.
+\end{itemize}
+}
+
+\headerbox{Ch9 Quiz Results \& Traps}{name=conclusionp2,column=2,span=2,below=resultsp2,above=referencesp2}{
+\begin{multicols}{2}
+\paragraphbox{Score: 9/9 (100\%)}
+\begin{itemize}\compresslist
+\item End-user DBMS for multiple users in a company $\rightarrow$ False.
+\item Enterprise DBMS supports large-volume enterprise apps.
+\item SQL for relational databases $\rightarrow$ True.
+\item One DAM class per concrete problem-domain class.
+\item One-to-one mapping claim for RDBMS persistence $\rightarrow$ False.
+\end{itemize}
+
+\columnbreak
+\paragraphbox{More Correct Answers}
+\begin{itemize}\compresslist
+\item ORDBMS supports simple + complex types; RDBMS mainly simple types.
+\item Not DM design activity: creating network diagram.
+\item Indexing reason: increase database access speed.
+\item Non-relational product among options: Amazon DynamoDB.
+\item Ch9 Q1 trap framing retained: end-user DBMS fits single user/small workgroup scenarios.
+\end{itemize}
+\end{multicols}
+}
+
+\headerbox{Selecting Storage Format}{name=introductionp2,column=1,row=0,bottomaligned=objectivesp2}{
+\begin{itemize}\compresslist
+\item Files: sequential/random access.
+\item Database options: End-user DBMS, Enterprise DBMS, OODB, ORDBMS, RDBMS, NoSQL.
+\item End-user DBMS is not for large multi-user enterprise workloads (quiz trap).
+\item Enterprise DBMS supports large volumes and enterprise-wide applications.
+\item SQL is used with relational databases.
+\end{itemize}
+}
+
 \headerbox{Optimization \& Volumetrics}{name=methodp2,column=0,below=objectivesp2,bottomaligned=conclusionp2}{
 \paragraphbox{Tradeoffs}
 \begin{itemize}\compresslist
@@ -271,37 +302,6 @@
 \item Security: access control, encryption, backup.
 \item Cultural/political constraints can shape storage decisions.
 \end{itemize}
-\end{itemize}
-}
-
-\headerbox{Ch9 Quiz Results \& Traps}{name=conclusionp2,column=2,span=2,row=0,below=resultsp2,above=referencesp2}{
-\begin{multicols}{2}
-\paragraphbox{Score: 9/9 (100\%)}
-\begin{itemize}\compresslist
-\item End-user DBMS for multiple users in a company $\rightarrow$ False.
-\item Enterprise DBMS supports large-volume enterprise apps.
-\item SQL for relational databases $\rightarrow$ True.
-\item One DAM class per concrete problem-domain class.
-\item One-to-one mapping claim for RDBMS persistence $\rightarrow$ False.
-\end{itemize}
-
-\columnbreak
-\paragraphbox{More Correct Answers}
-\begin{itemize}\compresslist
-\item ORDBMS supports simple + complex types; RDBMS mainly simple types.
-\item Not DM design activity: creating network diagram.
-\item Indexing reason: increase database access speed.
-\item Non-relational product among options: Amazon DynamoDB.
-\item Ch9 Q1 trap framing retained: end-user DBMS fits single user/small workgroup scenarios.
-\end{itemize}
-\end{multicols}
-}
-
-\headerbox{Visual Aids Not Captured in Text}{name=referencesp2,column=0,above=bottom}{
-\begin{itemize}\compresslist
-\item Patient/Symptom/Appointment ERD figure.
-\item Patient-DAM, Symptom-DAM, Appointment-DAM relationship diagrams.
-\item Payment Type Index to Order pointer sample visualization.
 \end{itemize}
 }
 

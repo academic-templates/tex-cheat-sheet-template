@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.8)  8 MAY 2026 18:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.9)  9 MAY 2026 00:02
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -912,7 +912,7 @@ Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 \bibhang=\skip93
 \blx@bcfin=\read3
 \blx@bcfout=\write4
-\blx@langwohyphens=\language5
+\blx@langwohyphens=\language9
 \c@mincomprange=\count379
 \c@maxcomprange=\count380
 \c@mincompwidth=\count381
@@ -1247,22 +1247,121 @@ Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 
-Underfull \hbox (badness 5260) in paragraph at lines 54--54
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 87--87
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--87
+
+ []
+
+
+Overfull \hbox (13.37247pt too wide) in paragraph at lines 87--87
+\T1/ppl/m/n/10 sign mod-els: fac-tor-ing, par-ti-tions/collaborations,
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 87--87
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--87
+
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 87--87
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--87
+
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 87--87
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--87
+
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 87--87
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--87
+
+ []
+
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+
+Underfull \hbox (badness 8056) in paragraph at lines 95--95
+[]\T1/ppl/m/n/10 Optimization and non-func-tional re-quire-
+ []
+
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 126--126
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
+
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 126--126
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
+
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 126--126
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
+
+ []
+
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+
+Underfull \hbox (badness 5260) in paragraph at lines 136--136
 []\T1/ppl/m/n/10 Balance mod-els by cross-checking doc-u-
  []
 
 
-Underfull \hbox (badness 4108) in paragraph at lines 54--54
+Underfull \hbox (badness 4108) in paragraph at lines 136--136
 []\T1/ppl/b/n/10 Functional vs Be-hav-ioral: \T1/ppl/m/n/10 se-quence di-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 54--54
+Underfull \hbox (badness 10000) in paragraph at lines 136--136
 \T1/ppl/m/n/10 a-grams vs use cases; ac-tors/messages
  []
 
 
-Underfull \hbox (badness 2809) in paragraph at lines 54--54
+Underfull \hbox (badness 2809) in paragraph at lines 136--136
 \T1/ppl/m/n/10 in se-quences or CRUDE vs use-case ac-
  []
 
@@ -1270,196 +1369,61 @@ Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 97--97
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
-
- []
-
-
-Overfull \hbox (13.37247pt too wide) in paragraph at lines 97--97
-\T1/ppl/m/n/10 sign mod-els: fac-tor-ing, par-ti-tions/collaborations,
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 97--97
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
-
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 97--97
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
-
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 97--97
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
-
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 97--97
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
-
- []
-
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-
-Underfull \hbox (badness 10000) in paragraph at lines 110--110
+Underfull \hbox (badness 10000) in paragraph at lines 149--149
 []\T1/ppl/m/n/10 Organize by in-her-i-tance, ag-gre-ga-
  []
 
-
-! Package pgf Error: No shape named `conclusionse' is known.
-
-See the pgf package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.110 }
-       
-This error message was generated by an \errmessage
-command, so I can't give any explicit help.
-Pretend that you're Hercule Poirot: Examine all clues,
-and deduce the truth by order and method.
-
 Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 
-Underfull \hbox (badness 3849) in paragraph at lines 122--122
+Underfull \hbox (badness 3849) in paragraph at lines 161--161
 []\T1/ppl/b/n/10 Custom: \T1/ppl/m/n/10 spe-cial-ized re-quire-ments, flex-i-
  []
 
 
-Underfull \hbox (badness 1132) in paragraph at lines 122--122
+Underfull \hbox (badness 1132) in paragraph at lines 161--161
 \T1/ppl/m/n/10 ven-dor ex-per-tise, \T1/ppl/b/n/10 more thor-oughly tested
  []
 
 
-Underfull \hbox (badness 1571) in paragraph at lines 122--122
+Underfull \hbox (badness 1571) in paragraph at lines 161--161
 \T1/ppl/m/n/10 ter-prise sys-tems; must fit pro-vided func-
  []
 
 
-Underfull \hbox (badness 1701) in paragraph at lines 122--122
+Underfull \hbox (badness 1701) in paragraph at lines 161--161
 []\T1/ppl/b/n/10 Outsourcing: \T1/ppl/m/n/10 trans-fer de-ci-sion/control to
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 122--122
+Underfull \hbox (badness 10000) in paragraph at lines 161--161
 []\T1/ppl/m/n/10 System in-te-gra-tion: com-bine pack-ages,
  []
 
 
-Underfull \hbox (badness 3907) in paragraph at lines 122--122
+Underfull \hbox (badness 3907) in paragraph at lines 161--161
 \T1/ppl/m/n/10 legacy sys-tems, and new soft-ware; key
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 122--122
+Underfull \hbox (badness 10000) in paragraph at lines 161--161
 []\T1/ppl/m/n/10 Acquisition steps: iden-tify in-house
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 122--122
+Underfull \hbox (badness 10000) in paragraph at lines 161--161
 \T1/ppl/m/n/10 tools/skills, eval-u-ate pack-ages, lo-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 122--122
+Underfull \hbox (badness 10000) in paragraph at lines 161--161
 \T1/ppl/m/n/10 cate ven-dors, use RFP/RFI/RFQ,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 122--122
+Underfull \hbox (badness 10000) in paragraph at lines 161--161
 \T1/ppl/m/n/10 com-pare al-ter-na-tives us-ing tech-ni-
- []
-
-
-! Package pgf Error: No shape named `conclusionse' is known.
-
-See the pgf package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.122 }
-       
-(That was another \errmessage.)
-
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 153--153
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 153--153
-
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 153--153
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 153--153
-
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 153--153
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 153--153
-
- []
-
-
-! Package pgf Error: No shape named `referencesnw' is known.
-
-See the pgf package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.153 }
-       
-(That was another \errmessage.)
-
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-
-Underfull \hbox (badness 8056) in paragraph at lines 161--161
-[]\T1/ppl/m/n/10 Optimization and non-func-tional re-quire-
  []
 
 Missing character: There is no ; in font nullfont!
@@ -1508,7 +1472,81 @@ Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 
-Underfull \hbox (badness 4479) in paragraph at lines 211--211
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 233--233
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 233--233
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 233--233
+[]\T1/ppl/m/n/10 ORDBMS ex-tends RDBMS with user-
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 233--233
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 233--233
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 233--233
+[]\T1/ppl/m/n/10 Rule 4: map single-valued ag-gre-ga-
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 233--233
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 233--233
+
+ []
+
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+
+Underfull \hbox (badness 10000) in paragraph at lines 241--241
+[]\T1/ppl/m/n/10 Patient-DAM, Symptom-DAM,
+ []
+
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 264--264
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 264--264
+
+ []
+
+
+Overfull \hbox (242.67111pt too wide) in paragraph at lines 264--264
+[][][][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 264--264
+
+ []
+
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+Missing character: There is no ; in font nullfont!
+
+Underfull \hbox (badness 4479) in paragraph at lines 274--274
 []\T1/ppl/m/n/10 Database op-tions: End-user DBMS, En-
  []
 
@@ -1516,164 +1554,57 @@ Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 243--243
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 243--243
+Underfull \hbox (badness 10000) in paragraph at lines 291--291
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 243--243
-[]\T1/ppl/m/n/10 ORDBMS ex-tends RDBMS with user-
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 243--243
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 243--243
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 243--243
-[]\T1/ppl/m/n/10 Rule 4: map single-valued ag-gre-ga-
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 243--243
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 243--243
-
- []
-
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-
-Underfull \hbox (badness 10000) in paragraph at lines 260--260
-
- []
-
-
-Underfull \hbox (badness 1609) in paragraph at lines 260--260
+Underfull \hbox (badness 1609) in paragraph at lines 291--291
 []\T1/ppl/m/n/10 Improve stor-age ef-fi-ciency: nor-mal-iza-tion
  []
 
 
-Underfull \hbox (badness 3449) in paragraph at lines 260--260
+Underfull \hbox (badness 3449) in paragraph at lines 291--291
 []\T1/ppl/m/n/10 Improve ac-cess speed: de-normalization,
  []
 
 
-Underfull \hbox (badness 1062) in paragraph at lines 260--260
+Underfull \hbox (badness 1062) in paragraph at lines 291--291
 []\T1/ppl/m/n/10 Clustering places sim-i-lar records close to-
  []
 
 
-Underfull \hbox (badness 1558) in paragraph at lines 260--260
+Underfull \hbox (badness 1558) in paragraph at lines 291--291
 []\T1/ppl/m/n/10 Indexing uses in-memory in-dex en-tries +
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 260--260
+Underfull \hbox (badness 10000) in paragraph at lines 291--291
 
  []
 
 
-Underfull \hbox (badness 7047) in paragraph at lines 260--260
+Underfull \hbox (badness 7047) in paragraph at lines 291--291
 []\T1/ppl/m/n/10 Initial rows: 50,000 $\OMS/cmsy/m/n/10 !$ \T1/ppl/m/n/10 ini-t
 ial vol-ume:
  []
 
-
-! Package pgf Error: No shape named `conclusionp2se' is known.
-
-See the pgf package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.260 }
-       
-(That was another \errmessage.)
-
 Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 Missing character: There is no ; in font nullfont!
 
-Underfull \hbox (badness 2150) in paragraph at lines 275--275
+Underfull \hbox (badness 2150) in paragraph at lines 306--306
 []\T1/ppl/m/n/10 Create one DAM class for each con-crete
  []
 
 
-Underfull \hbox (badness 3029) in paragraph at lines 275--275
+Underfull \hbox (badness 3029) in paragraph at lines 306--306
 []\T1/ppl/m/n/10 Nonfunctional re-quire-ments af-fect-ing DM
  []
 
 
-Underfull \hbox (badness 3128) in paragraph at lines 275--275
+Underfull \hbox (badness 3128) in paragraph at lines 306--306
 []\T1/ppl/m/n/10 Security: ac-cess con-trol, en-cryp-tion,
- []
-
-
-! Package pgf Error: No shape named `conclusionp2se' is known.
-
-See the pgf package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.275 }
-       
-(That was another \errmessage.)
-
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 298--298
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 298--298
-
- []
-
-
-Overfull \hbox (242.67111pt too wide) in paragraph at lines 298--298
-[][][][][][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 298--298
-
- []
-
-
-! Package pgf Error: No shape named `referencesp2nw' is known.
-
-See the pgf package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.298 }
-       
-(That was another \errmessage.)
-
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-Missing character: There is no ; in font nullfont!
-
-Underfull \hbox (badness 10000) in paragraph at lines 306--306
-[]\T1/ppl/m/n/10 Patient-DAM, Symptom-DAM,
  []
 
 Missing character: There is no ; in font nullfont!
@@ -1699,18 +1630,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 30349 strings out of 476182
- 640357 string characters out of 5795596
+ 30345 strings out of 476106
+ 640149 string characters out of 5793934
  2002975 words of memory out of 5000000
- 51871 multiletter control sequences out of 15000+600000
+ 51876 multiletter control sequences out of 15000+600000
  577434 words of font info for 66 fonts, out of 8000000 for 9000
- 14 hyphenation exceptions out of 8191
- 117i,8n,131p,1890b,1039s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 59 hyphenation exceptions out of 8191
+ 117i,8n,131p,1890b,1037s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texl
 ive/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-di
 st/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on main.pdf (2 pages, 270644 bytes).
+Output written on main.pdf (2 pages, 270750 bytes).
 PDF statistics:
  68 PDF objects out of 1000 (max. 8388607)
  33 compressed objects within 1 object stream
